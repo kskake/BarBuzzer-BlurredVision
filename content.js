@@ -33,7 +33,7 @@ const QUESTIONS = [
   },
   {
     id: 'lm4',
-    imageUrl: 'https://images.unsplash.com/photo-1564507592333-c60657eea813?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=80',
     category: 'Landmarks',
     correctAnswer: 'Taj Mahal',
     options: ['Taj Mahal', 'Hagia Sophia', 'Alhambra', 'Angkor Wat'],
@@ -54,7 +54,7 @@ const QUESTIONS = [
   },
   {
     id: 'lm7',
-    imageUrl: 'https://images.unsplash.com/photo-1528072168373-b8ba702079c7?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=800&q=80',
     category: 'Landmarks',
     correctAnswer: 'Sydney Opera House',
     options: ['Sydney Opera House', 'Guggenheim Bilbao', 'Walt Disney Concert Hall', 'Elbphilharmonie'],
@@ -114,7 +114,7 @@ const QUESTIONS = [
   /* ── SPORTS ───────────────────────────────────────────────────────────── */
   {
     id: 'sp1',
-    imageUrl: 'https://images.unsplash.com/photo-1614632537190-23e414627d89?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=800&q=80',
     category: 'Sports',
     correctAnswer: 'Soccer Ball',
     options: ['Soccer Ball', 'Volleyball', 'Rugby Ball', 'Medicine Ball'],
@@ -256,7 +256,7 @@ const QUESTIONS = [
   },
   {
     id: 'bd15',
-    imageUrl: 'https://images.unsplash.com/photo-1474979266404-7ea319b9432d?auto=format&fit=crop&w=800&q=80',
+    imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/DFC_3933_A_close-up_of_a_pile_of_pitted_green_olives_showing_their_smooth_glossy_skins_and_hollow_centers.jpg?width=800',
     category: 'Bar & Drinks',
     correctAnswer: 'Olives',
     options: ['Olives', 'Grapes', 'Cherries', 'Capers'],
